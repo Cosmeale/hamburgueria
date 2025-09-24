@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo/estilo.css">
+    <title>Hamburgueria</title>
+</head>
+<header>
+        <nav>
+            <a href="#lanches">lanche</a>
+            <a href="#bebidas">bebida</a>
+            <a href="#combos">combo</a>
+            
+        </nav>
+        <figure>
+            <img class="imagem-logo" src="img/Logo.png" alt="logo">
+        </figure>
+        
+    </header>
+<body>
+    <section class="conteudo">
+        <h1>Aqui você encontra os melhores lanches da cidade!</h1>
+
+        <section class="banner">
+            <img id = "slide" src=" img/lanche4.jpg"alt= "banner lanche">
+        </section>
+        <script>
+            let imagens=[
+            "img/lanche4.jpg",
+            "img/lanche5.jpg",
+            "img/lanche6.jpg",
+            "img/lanche7.jpg",
+            "img/lanche8.jpg",
+            "img/lanche9.jpg",
+            "img/lanche10.jpg",
+         ];
+         let index=0;
+         let slide=document.getElementById("slide");
+
+         function trocarimagem(){
+            index++;
+            if(index>= imagens.length){
+                index= 0
+
+            }
+            slide.style.opacity=0;//fade-out
+            setTimeout(()=>{
+                slide.src=imagens[index];
+                slide.style.opacity=1;//fade-in
+            },500);
+         }
+         setInterval(trocarimagem,2500);//trocar imagem a cada 3 segundos
+        </script>
+
+        <h1>venha conhecer nossa hamburguer artesanal e se apaixonar!</h1>
+
+    <br>
+    <a href="#" id="lanches">Lanches</a>
+    </section>
+    <section class="conteudo" id="grid-conteudo">
+        <h5>Opções de lanches</h5>
+        <br>
+        <div class="grid">
+            <div><figure>
+                <img class="imagem-site" src="img/lanche5.jpg"alt="lanche">
+                </figure> 
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/lanche6.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/lanche7.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/lanche8.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/lanche9.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/lanche10.jpg"alt="lanche">
+                </figure>
+            </div>
+        </div>
+
+    </section>
+>
+    <br>
+    <a href="#" id="bebidas">Bebidas</a>
+    <br>
+    
+    <section class="conteudo" id="grid-conteudo">
+        <h5>Opções bebidas</h5>
+        <br>
+        <div class="grid">
+            <div><figure>
+                <img class="imagem-site" src="img/cocalata.jpg"alt="lanche">
+                </figure> 
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/cocalata_zero.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/guaranalata_jesus.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/guaranalata_zero.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/guaranalata.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/suconatural.jpg"alt="lanche">
+                </figure>
+            </div>
+        </div>
+
+    </section>
+
+    <br>
+    <a href="#" id="combos">combo</a>
+    <br>
+    <section class="conteudo" id="grid-conteudo">
+        <h5>Opções combo</h5>
+        <br>
+        <div class="grid">
+            <div><figure>
+                <img class="imagem-site" src="img/combo1.jpg"alt="lanche">
+                </figure> 
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/combo2.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/combo3.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/combo4.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/combo5.jpg"alt="lanche">
+                </figure>
+            </div>
+            <div><figure>
+                <img class="imagem-site" src="img/combo6.jpg"alt="lanche">
+                </figure>
+            </div>
+        </div>
+
+    </section>
+   <a href="https://wa.me/5511971968598?text=gostaria%20de%20fazer%20um%20pedido"><h1> faça seu pedido</h1></a>
+ 
+</body>
+
+
+ <footer>
+        <section class="conteudo" id="grid-conteudo">
+            <div class="grid">   
+                <div><figure>
+                    <img  src="img/Logo2.png" alt="tecnologia">
+                </figure> 
+                </div> 
+
+                <div>
+                    <h4>Endereço</h4>
+                    <p>Rua Exemplo, 123 - Centro</p>
+                    <p>Telefone: (11) 1234-5678</p>
+                    
+
+                <div><figure>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.269961856626!2d-46.18879072355654!3d-23.5227908153611!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cdd93c2b51810b%3A0x30604ec39a59cdc9!2sT7M%20Cl%C3%ADnica!5e0!3m2!1spt-BR!2sbr!4v1756424102972!5m2!1spt-BR!2sbr" width="auto" height="auto" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+       <p>Todos os direitos reservados - XYZ lanche</p>
+    </footer>
+</html>
